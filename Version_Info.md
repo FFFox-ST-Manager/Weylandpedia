@@ -1,3 +1,92 @@
+# 20261230 Changelog
+
+- new WeyPhone app: NaraNet. See which models are healthy, switch by tapping one on the map, mix several models with your own percentages, and give PromptOS shifts like Hard Mode or Horror a chance to roll on each new reply. OpenRouter, the Claude API and custom endpoints can be mixed in with HelixMind. __Add it from the WeyStore.__
+- NaraNet's Message Hacker runs texts, Copycat, PawXai, Foxfire and LTM memories on free OpenRouter models, so they don't use up your HelixMind messages (needs your own OpenRouter key)
+- new WeyPhone app: MuseBox. Build a pixel sprite of your persona, save outfits and swap them mid-scene, ask Muse for help with a persona, and let Puppet draft your reply. __Add it from the WeyStore.__
+- new WeyPhone app: Weyland Library. 84 illustrated books of Weyland lore, 4 of them locked away. You can also switch off a book's lore for your roleplays. It's free and uses no messages. __Add it from the WeyStore.__
+- new WeyPhone app: Mika's Design Studio, by Mika (fdigl). A theme store for all of WeyTav, with an optional Discord layout and a button to share a message as a picture. __Add it from the WeyStore.__
+- Foxfire Fortunes is now available for Paw Patrol Plus
+- Foxfire Fortunes: new fortunes stay folded until you reveal them, chapters advance properly with Analysis on, and burning a fortune has actual fire now
+- new Legacy Art Pack in the Character Downloader: 1,669 original expressions for 19 characters. Switch between current and legacy art in Mien
+- lorebook: 33 new entries and over 75 updated ones. New lore includes Siberia, the Dushenki, Protogens, Avians, Ursamimi, Risumimi, Anthros, Aquans, Zhenlong, The Kiln and Keppler Cattle Farm
+- 10 new subbots: Chaska, Marnie, Jade, Chloe, Kempa, Herman, Nicklas, Dottie, Josie and Kaylee
+- new Smart Intimacy setting in PromptOS: a character's intimacy details are only sent once the roleplay gets there (on by default)
+- new Prompt Order setting in PromptOS. Beta is the new default and lets Claude reuse more of your prompt on the Claude API and OpenRouter. Classic is the old order
+- new "Third Party" narrative focus in PromptOS, for following side characters and NPCs
+- characters talk more in ONYX and RUBY scenes (increased percentages by 15%)
+- LTM memories can be twice as long
+- fixed Vector Storage using the wrong embedding model (was set to small, now large). Your lorebook gets re-embedded once
+- side apps now use GLM 5 Thinking by default, with DeepSeek V4.1 Flash as backup (the other way around for Copycat and Puppet) (we tested this, thinking does very well)
+- NaraNet: HelixMind's Gemini models share a limit of 30 replies per 24 hours. Your own OpenRouter key isn't affected
+- new Weyland Support window for exporting and importing lorebooks, personas, chats and WeyPhone data
+- Chat History has a Backups button to view, restore or delete a chat's backups
+- older chats pick up newly added outfits, and outfit codes work from the first reply
+- fixed characters wearing the wrong outfit after reopening Mirror Weyland, Weybot or duo chats
+- the Stop button now stops the whole reply when mixing models rather than being counted like an error
+- failed messages that HelixMind refunds no longer count as used
+- dorm rooms are no longer sent once the student living there is a junior
+- phones: Back closes menus first and asks before leaving WeyTav, and side characters no longer get stuck on screen
+- the WeyStore has new categories, and the home screen has a WeyPhone button
+- many bug fixes
+
+**Characters Updates**
+
+Bianca
+
+- fixed an expression typo
+
+Briar
+
+- underwear and naked new expression released
+
+Chaska
+
+- initial release to Beta
+
+Hannah
+
+- new expressions released
+
+Jade
+
+- initial release to Beta
+
+Jenn
+
+- new expressions released
+
+Karmen
+
+- new expressions released
+
+Kiera
+
+- main new expressions released
+
+Lentyl
+
+- full release
+
+Loona
+
+- fixed a few expressions
+
+Marnie
+
+- initial release to Beta
+
+Nefara
+
+- new expressions released
+
+Nix
+
+- new expressions released
+
+Rivera
+
+- new expressions released
+
 # 20261120 Changelog
 
 - New Beta prompt in PromptOS: **Beta Prompt 3**. Same as Current, but with a reworked scene sheet that reduces models from capitalizing ONE random word per SENTENCE
