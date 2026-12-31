@@ -1,3 +1,34 @@
+# 20261231 Changelog
+
+- Mien: everyone can browse every expression of the bonus outfits now. Wearing them still takes Paw Patrol Plus
+- Alpha and Beta monthly keys now only have to be entered in one location each month. The home screen, Mien and the Character Downloader all unlock one another
+- PromptOS: the Starting Scenario picker now works for Marnie, Chaska and Jade
+- NaraNet: AnonRouter, NanoGPT, Z.ai and Google AI Studio now work through Custom URL (addresses are under the ? there), and unsupported providers tell you so
+- NaraNet: Gemini 3.6 Flash and 3.8 Flash no longer count toward the daily Gemini limit ; feel free to use for LTMs or CopyCat or etc
+- NaraNet: turning it off also turns off Model Mixing, and Core models shows the full list again
+- NaraNet: fixed bugs around message failure detection. Model Mixing also now moves on to the next model if one is maxed out for the day
+- security fix: the HelixMind message tracker was sending your Custom URL key to HelixMind even if it was for another provider. It only sends HelixMind keys now. No keys were logged, so you don't need to reset anything
+- MuseBox: Ask Muse knows Weyland lore now, and personas can have heterochromia in the pixel creator 
+- WeyPhone: new size slider on PC (Settings > Phone & Clock)
+- phones: a lot more room to type in MuseBox and other WeyPhone apps
+- Weyland Library: you can now hold the back button to return to the front page
+- Foxfire Fortunes and Last Smoke can pause their music when you leave WeyTav (option in their settings)
+- lorebook: species entries pick up everyday words like doggirl, catgirl and raccoon girl
+- Chaska, Chloe, Marnie and Jade added to the character roster, Housing and Dorm Layouts
+- created a restart button that will let you restart from within WeylandTavern without closing it (requires one last restart to get on the updated start bat/sh file)
+- many bug fixes
+
+**Characters Updates**
+
+Chaska
+
+- swapped two images in the greeting
+- updated some expressions
+
+Jade
+
+- updated outfits to new versions
+
 # 20261230 Changelog
 
 - new WeyPhone app: NaraNet. See which models are healthy, switch by tapping one on the map, mix several models with your own percentages, and give PromptOS shifts like Hard Mode or Horror a chance to roll on each new reply. OpenRouter, the Claude API and custom endpoints can be mixed in with HelixMind. __Add it from the WeyStore.__
